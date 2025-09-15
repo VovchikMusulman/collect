@@ -1,0 +1,28 @@
+{
+  "name": "gr426_atvni/collect",
+  "description": "Module for working with arrays ",
+  "type": "library",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "VovchikMusulman",
+      "email": "slavaatam83@gmail.com"
+    }
+  ],
+  "minimum-stability": "dev",
+  "require": {
+    "php": "^7.4 | ^8.0",
+    "vendor/package": "1.3.2",
+    "vendor/package2": "1.*",
+    "vendor/package3": "^2.0.3",
+    "another-vendor/package": "1.*"
+  },
+  "autoload": {
+    "psr-4": {
+      "Collect\\": "src/"
+    },
+    "files": [
+      "src/helpers.php"
+    ]
+  }
+}
